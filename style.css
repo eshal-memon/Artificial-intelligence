@@ -1,0 +1,16 @@
+@keyframes fade {
+    from{
+        opacity: 0;
+        background-color: #F0C386;
+    }
+    to{
+        opacity: 1;
+        background-color: #98CEEB;
+    }
+}
+.box1{
+    height: 70px;
+    width: 110px;
+    border: 2px solid black;
+    animation: fade 3s ease-in infinite; 
+}

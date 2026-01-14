@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       /* @keyframes fade {
+    from{
+        opacity: 0;
+        background-color: #f08f07;
+    }
+    to{
+        opacity: 1;
+        background-color: #032f47;
+    }
+}
+.box1{
+    height: 250px;
+    width: 300px;
+    border: 2px solid black;
+    animation: fade 3s ease-in infinite; 
+}*/
+@keyframes transfor {
+    from{
+    transform: rotate(0deg) scale(1);
+    }
+    to{
+        transform: rotate(360deg) scale(2);
+    }
+}
+.box2{
+    height: 80px;
+    width: 60px;
+    border: 2px solid black;
+    animation: transfor 2s ease-in  infinite;
+    top: 50%;
+    left: 50%;
+}
+    </style>
+</head>
+<body>
+    
+    <div class="box1"></div>
+    <center>
+
+    <div class="box2"></div>
+    </center>
+    
+</body>
+</html>

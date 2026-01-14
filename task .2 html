@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            color: solid navy;
+            border: 100px;
+            border-radius: 2px;
+            width: 220;
+            padding: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+         <h1> hello </h1>
+    </div>
+    <h1>pakistan</h1>
+    <p>Pakistan is a South Asian country that officially became the Islamic Republic of Pakistan on August 14
+     , 1947, after gaining independence from British rule. It is the world's fifth-most populous country
+     , with its capital in Islamabad and its largest city being Karachi. Pakistan has a diverse landscape
+    ranging from the coastal Arabian Sea to the Himalayan foothills and is known for its rich cultural
+    heritage, historical sites, and hospitality. The country shares borders with India, Afghanistan,
+     Iran, and China and has a strategic location at the crossroads of South Asia, Central Asia, and
+     the Middle East. </p>
+     <h2>province of pakistan</h2>
+</body>
+</html>
